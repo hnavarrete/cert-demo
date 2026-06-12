@@ -136,7 +136,7 @@
   <div class="logo">VG</div>
   <div>
     <h1>VG Certificaciones</h1>
-    <div class="sub">Encuestador EUDR · prototipo de formularios y auditoría</div>
+    <div class="sub">Captura de campo audit-grade · EUDR + multi-certificación · offline-first</div>
   </div>
   <div class="spacer"></div>
   <div id="syncbadge" style="display:flex;align-items:center;gap:8px;margin-right:12px;font-size:12px;font-weight:600;cursor:pointer" title="Estado de captura offline">
@@ -161,6 +161,35 @@
     <p class="lead">Qué tan completa está la digitalización de cada certificación para captura en campo. Datos reales del bundle de form-schemas (generado del repositorio).</p>
     <div class="kpis" id="kpis"></div>
     <div class="grid" id="certgrid"></div>
+
+    <h2 class="section" style="margin-top:26px">Lo que nos diferencia — captura de campo audit-grade</h2>
+    <p class="lead">Serio para certificar, distinto para ganar. El productor es dueño de su dato; VG monetiza el servicio de estructurarlo y entregarlo al certificador.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:12px">
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">📴 Offline-first total</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">Captura sin señal en el campo. El dato se guarda en el dispositivo y se sincroniza solo al volver la conexión. El dato del campo nunca se bloquea ni se pierde.</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">🛡️ Antifraude con nivel de verificación</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">Cruce satelital de deforestación, plausibilidad de área y rendimiento, foto geo-etiquetada. Se paga por dato verificado, no por casilla marcada — gamificación seria, no el juego de los demás.</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--forest);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">🔒 Cadena de integridad</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">Cada respuesta se sella criptográficamente; alterarla rompe la cadena y se detecta. Datos inalterables, listos para auditoría — base para ser ente de certificación.</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">🗺️ Polígono del visor (no se recaptura)</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">El polígono de la finca se reutiliza del mapa que el productor ya tiene. Una sola geometría alimenta todas las certificaciones. Mapas offline para el campo.</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">📄 Entregable al formato del certificador</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">Exporta en el formato exacto que pide cada norma (DDS para EUDR, OSP para USDA, checklist para GLOBAL G.A.P.), con borrador de vista previa antes de entregar.</div>
+      </div>
+      <div style="background:#fff;border:1px solid var(--line);border-left:3px solid var(--forest);border-radius:12px;padding:14px 16px">
+        <b style="color:var(--navy);font-size:14px">🔁 Interoperable con KoboToolbox / ODK</b>
+        <div style="color:var(--muted);font-size:13px;margin-top:6px;line-height:1.5">Importa y exporta XLSForm, el estándar de captura de datos en campo. Amigable y versátil con los formatos móviles que el sector ya usa.</div>
+      </div>
+    </div>
   </section>
 
   <!-- FINCA 360 -->
@@ -659,4 +688,3 @@ window.addEventListener('offline', updateSyncBadge);
 </script>
 </body>
 </html>
-<!-- noindex demo -->
